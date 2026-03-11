@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Admin Dashboard</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <div class="admin-container animate-up">
+        <div class="admin-header">
+            <h1>Admin Control Panel</h1>
+            <p class="admin-subtitle">Manage and resolve civic issues.</p>
+        </div>
+
+        <div class="analytics-cards fade-in">
+            <div class="stat-card">
+                <h3>Total Issues</h3>
+                <div class="stat-value" id="stat-total">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <div class="stat-value stat-pending" id="stat-pending">0</div>
+            </div>
+            <div class="stat-card">
+                <h3>Resolved</h3>
+                <div class="stat-value stat-resolved" id="stat-resolved">0</div>
+            </div>
+        </div>
+
+        <div class="admin-table-container fade-in">
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>ID / Date</th>
+                        <th>Title</th>
+                        <th>Location</th>
+                        <th>Reported By</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody id="admin-issues-body">
+                    <!-- Rows injected via JS -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/admin.js"></script>
+</body>
+</html>

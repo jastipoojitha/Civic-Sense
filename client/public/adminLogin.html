@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Admin Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+    <div class="hero" style="justify-content: center; align-items: center;">
+        <div class="auth-card fade-in" style="position: static; transform: none; max-width: 450px;">
+            <h2 style="text-align: center; font-size: 32px; margin-bottom: 10px;" id="auth-title">Admin Portal</h2>
+            <p style="text-align: center; color: #666; margin-bottom: 30px; font-size: 14px;">Manage and resolve civic issues efficiently</p>
+            <div id="auth-error" class="form-msg"></div>
+            <form id="admin-form">
+                <input type="text" id="username" placeholder="Admin Username" required>
+                <input type="password" id="password" placeholder="Password" required>
+                
+                <button type="submit" class="btn" id="auth-submit">Log In</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/adminAuth.js"></script>
+</body>
+</html>

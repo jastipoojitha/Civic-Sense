@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Issue Status</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/issueStatus.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <div class="container animate-up">
+        <h1 class="page-title">Track Issues</h1>
+        
+        <div class="tabs">
+            <div class="tab active" data-tab="my-issues">My Issues</div>
+            <div class="tab" data-tab="all-issues">All Issues</div>
+        </div>
+
+        <div id="status-grid" class="issues-grid-status">
+            <!-- Issue cards injected dynamically -->
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/issueStatus.js"></script>
+</body>
+</html>

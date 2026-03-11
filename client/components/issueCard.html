@@ -1,0 +1,15 @@
+<div class="issue-card" data-id="${issue._id}">
+    <div class="card-image-wrapper">
+        <img src="${issue.imageUrl ? 'http://localhost:5000' + issue.imageUrl : 'assets/images/placeholder.jpg'}" alt="Issue Image" class="issue-image">
+        <div class="status-badge ${issue.status.replace(/\s+/g, '-').toLowerCase()}">${issue.status}</div>
+    </div>
+    <div class="card-content">
+        <h3 class="issue-title">${issue.title}</h3>
+        <p class="issue-location"><i class="icon-location"></i> ${issue.location.address || issue.city}</p>
+        <p class="issue-desc">${issue.description}</p>
+        <div class="card-footer">
+            <span class="category-tag">${issue.category}</span>
+            <span class="report-time">${new Date(issue.createdAt).toLocaleDateString()}</span>
+        </div>
+    </div>
+</div>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Get Started</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/selection.css">
+</head>
+<body>
+    <div class="selection-container">
+        <h1 class="main-title">Your City, Your Voice.</h1>
+        <p class="main-desc">CivicSense connects citizens and local governments to resolve city infrastructure, sanitation, and safety issues efficiently.</p>
+        
+        <div class="role-cards">
+            <div class="role-card" data-role="citizen">
+                <div class="role-icon">👤</div>
+                <h3>Citizen</h3>
+                <p>Report and track civic issues</p>
+            </div>
+            <div class="role-card" data-role="admin">
+                <div class="role-icon">⚙️</div>
+                <h3>Admin</h3>
+                <p>Manage and resolve issues</p>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.querySelectorAll('.role-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const role = this.getAttribute('data-role');
+                if (role === 'citizen') {
+                    window.location.href = 'citizenLogin.html';
+                } else {
+                    window.location.href = 'adminLogin.html';
+                }
+            });
+        });
+    </script>
+</body>
+</html>

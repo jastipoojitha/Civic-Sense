@@ -1,0 +1,76 @@
+.report-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    background: var(--card-bg);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+@media (max-width: 768px) {
+    .report-container { flex-direction: column; }
+}
+
+.report-form {
+    flex: 1;
+    padding: 40px;
+    color: #000;
+}
+
+.report-form h2 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.report-form input, .report-form select, .report-form textarea {
+    background: #f5f5f5;
+    color: #000;
+    border: 1px solid #ddd;
+}
+
+.report-form input[type="file"] {
+    border: none;
+    padding: 14px 0;
+    background: transparent;
+}
+
+.report-form textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.map-instruction {
+    font-size: 14px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.report-msg {
+    margin-top: 10px;
+}
+
+.report-map-container {
+    flex: 1;
+    min-height: 400px;
+    position: relative;
+}
+
+#report-map {
+    width: 100%;
+    height: 100%;
+}
+
+.btn-submit {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    padding: 16px;
+    font-size: 18px;
+}
+
+.btn-submit:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}

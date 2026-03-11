@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <div class="hero">
+        <div class="bg-cards">
+            <div class="bg-card bg-card-1"></div>
+            <div class="bg-card bg-card-2"></div>
+            <div class="bg-card bg-card-3"></div>
+        </div>
+
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Your City, Your Voice.</h1>
+            <p class="hero-desc">CivicSense connects citizens and local governments to resolve city infrastructure, sanitation, and safety issues efficiently.</p>
+            
+            <select id="state-select" class="city-select">
+                <option value="" disabled selected>Select Your State...</option>
+                <option value="Andhra Pradesh">Andhra Pradesh</option>
+                <option value="Telangana">Telangana</option>
+                <option value="Karnataka">Karnataka</option>
+                <option value="Tamil Nadu">Tamil Nadu</option>
+                <option value="Maharashtra">Maharashtra</option>
+                <option value="Delhi">Delhi</option>
+                <option value="West Bengal">West Bengal</option>
+                <option value="Gujarat">Gujarat</option>
+                <option value="Uttar Pradesh">Uttar Pradesh</option>
+            </select>
+            
+            <select id="city-select" class="city-select" disabled>
+                <option value="" disabled selected>Select Your City...</option>
+            </select>
+        </div>
+
+        <div class="auth-card fade-in auth-card-delayed" id="auth-container">
+            <h2 id="auth-title">Welcome Back</h2>
+            <div id="auth-error" class="form-msg"></div>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Username (for Sign up)" class="hidden-input">
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="password" id="password" placeholder="Password" required>
+                <button type="submit" class="btn" id="auth-submit">Log In</button>
+            </form>
+            <span class="toggle-auth" id="toggle-auth">Don't have an account? Sign up</span>
+        </div>
+    </div>
+
+    <div class="dashboard-layout fade-in" id="dashboard-section" style="display: none;">
+        <div class="dashboard-sidebar">
+            <div class="filters-header">
+                <h2>City Issues</h2>
+                <select id="filter-status" class="filter-status-select">
+                    <option value="">All Statuses</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Assigned">Assigned</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+            </div>
+            
+            <div id="issues-grid" class="issues-grid">
+                <p>Loading issues...</p>
+            </div>
+        </div>
+        
+        <div class="dashboard-map">
+            <div id="map"></div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/stateCity.js"></script>
+    <script src="../js/dashboard.js"></script>
+</body>
+</html>

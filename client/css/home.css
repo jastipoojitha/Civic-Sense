@@ -1,0 +1,155 @@
+.hero {
+    min-height: calc(100vh - 80px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 50px;
+    position: relative;
+}
+
+.hero-content {
+    z-index: 10;
+    max-width: 600px;
+}
+
+.hero-title {
+    font-size: 64px;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 24px;
+}
+
+.hero-desc {
+    font-size: 20px;
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+.city-select {
+    max-width: 300px;
+    background: #fff;
+    color: #000;
+    margin-bottom: 15px;
+}
+
+.city-select:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-card {
+    background: var(--card-bg);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+    max-width: 400px;
+    width: 100%;
+    position: absolute;
+    right: 10%;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.auth-card-delayed {
+    animation-delay: 0.3s;
+}
+
+.auth-card h2 {
+    color: #000;
+    font-weight: 800;
+    margin-bottom: 24px;
+}
+
+.auth-card input {
+    background: #f5f5f5;
+    color: #000;
+    border: 1px solid #ddd;
+}
+
+.auth-card input:focus {
+    border-color: #000;
+}
+
+.hidden-input {
+    display: none;
+}
+
+.auth-card .btn {
+    width: 100%;
+    background: #000;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.auth-card .btn:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transform: translateY(-2px);
+}
+
+.toggle-auth {
+    color: #666;
+    text-align: center;
+    font-size: 14px;
+    cursor: pointer;
+    display: block;
+    margin-top: 10px;
+}
+
+.toggle-auth:hover {
+    color: #000;
+    text-decoration: underline;
+}
+
+.form-msg {
+    color: red;
+    font-size: 14px;
+    margin-bottom: 10px;
+    display: none;
+}
+
+.bg-cards {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.bg-card {
+    position: absolute;
+    background: rgba(255,255,255,0.05);
+    border-radius: 16px;
+    backdrop-filter: blur(5px);
+    animation: float 10s infinite ease-in-out alternate;
+}
+
+.bg-card-1 {
+    width: 200px;
+    height: 300px;
+    top: 10%;
+    left: 10%;
+    animation-delay: 0s;
+}
+
+.bg-card-2 {
+    width: 250px;
+    height: 150px;
+    bottom: 20%;
+    left: 30%;
+    animation-delay: 2s;
+}
+
+.bg-card-3 {
+    width: 300px;
+    height: 400px;
+    top: 20%;
+    right: 40%;
+    animation-delay: 1s;
+}
+
+@keyframes float {
+    0% { transform: translateY(0) rotate(0deg); }
+    100% { transform: translateY(-50px) rotate(5deg); }
+}

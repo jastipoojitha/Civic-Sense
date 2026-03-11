@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Report Issue</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" />
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/reportIssue.css">
+</head>
+<body>
+    <div id="navbar-container"></div>
+
+    <div class="container animate-up">
+        <div class="report-container">
+            <div class="report-form">
+                <h2>Report a Problem</h2>
+                <form id="report-form" enctype="multipart/form-data">
+                    <input type="text" id="issue-title" placeholder="Problem Title (e.g., Pothole on Main St)" required>
+                    
+                    <select id="issue-category" required>
+                        <option value="" disabled selected>Select Category</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="sanitation">Sanitation</option>
+                        <option value="utility">Utility</option>
+                        <option value="noise">Noise</option>
+                        <option value="safety">Safety</option>
+                        <option value="other">Other</option>
+                    </select>
+                    
+                    <textarea id="issue-desc" placeholder="Describe the problem in detail..." required></textarea>
+                    
+                    <input type="text" id="location-search" placeholder="Enter location (e.g., Street name, landmark)">
+                    <button type="button" class="btn" id="search-location-btn" style="margin-bottom: 20px;">Search Location</button>
+                    
+                    <input type="file" id="issue-image" accept="image/*" required>
+                    
+                    <input type="hidden" id="issue-lat">
+                    <input type="hidden" id="issue-lng">
+                    <input type="hidden" id="issue-address">
+                    
+                    <p class="map-instruction">* Please select the exact location on the map.</p>
+                    
+                    <button type="submit" class="btn btn-submit">Submit Report</button>
+                    <p id="report-msg" class="form-msg report-msg"></p>
+                </form>
+            </div>
+            <div class="report-map-container">
+                <div id="report-map"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/reportIssue.js"></script>
+</body>
+</html>

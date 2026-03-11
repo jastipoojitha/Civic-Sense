@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CivicSense - Citizen Login</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/home.css">
+</head>
+<body>
+
+    <div class="hero">
+        <div class="bg-cards">
+            <div class="bg-card bg-card-1"></div>
+            <div class="bg-card bg-card-2"></div>
+            <div class="bg-card bg-card-3"></div>
+        </div>
+
+        <div class="hero-content fade-in">
+            <h1 class="hero-title">Your City, Your Voice.</h1>
+            <p class="hero-desc">CivicSense connects citizens and local governments to resolve city infrastructure, sanitation, and safety issues efficiently.</p>
+        </div>
+
+        <div class="auth-card fade-in auth-card-delayed" id="auth-container">
+            <h2 id="auth-title">Welcome Back</h2>
+            <div id="auth-error" class="form-msg"></div>
+            <form id="auth-form">
+                <input type="text" id="username" placeholder="Username (for Sign up)" class="hidden-input">
+                <input type="email" id="email" placeholder="Email Address" required>
+                <input type="password" id="password" placeholder="Password" required>
+                
+                <select id="state-select" class="city-select">
+                    <option value="" disabled selected>Select Your State...</option>
+                    <option value="Andhra Pradesh">Andhra Pradesh</option>
+                    <option value="Telangana">Telangana</option>
+                </select>
+                
+                <select id="city-select" class="city-select" disabled>
+                    <option value="" disabled selected>Select Your City...</option>
+                </select>
+                
+                <button type="submit" class="btn" id="auth-submit">Log In</button>
+            </form>
+            <span class="toggle-auth" id="toggle-auth">Don't have an account? Sign up</span>
+        </div>
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/auth.js"></script>
+    <script src="../js/stateCity.js"></script>
+</body>
+</html>
